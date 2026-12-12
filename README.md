@@ -1,3 +1,5 @@
+> **Recovered project:** This repository was recovered from my previously banned GitHub account [@ShubhamKumarSahu-svg](https://github.com/ShubhamKumarSahu-svg) and is now maintained by [@ershubhamkrsahu](https://github.com/ershubhamkrsahu).
+
 # Building a Node + Express.js Rest API server using a repository pattern
 
 This is a complete example of a `Rest API server` which manages two collections: Post and BlogCategory.
