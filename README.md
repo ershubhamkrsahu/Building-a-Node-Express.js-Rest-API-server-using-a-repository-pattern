@@ -40,7 +40,7 @@ The easiest way to get started is to clone the repository:
 
 ```
 # Get the latest snapshot
-git clone https://github.com/claclacla/Building-a-Node-Express.js-Rest-API-server-using-a-repository-pattern
+git clone https://github.com/ershubhamkrsahu/Building-a-Node-Express.js-Rest-API-server-using-a-repository-pattern
 
 # Change directory
 cd Building-a-Node-Express.js-Rest-API-server-using-a-repository-pattern
